@@ -61,8 +61,14 @@ Direct connection to SQL Server (`final_*` tables), one-to-many relationships:
 **Why two sales measures?** The 215 restored lines have no product, so no cost. Profit computed from Total Sales would be inflated (revenue without cost). Profit and margin therefore use *Sales (Known Product)* so numerator and cost cover exactly the same rows; revenue KPIs use *Total Sales*.
 
 ## Dashboard (3 pages)
-Screenshots: `images/sales.png`, `images/profit_cost.png`, `images/customers_returns.png`
+### Sales
+![Sales page](images/sales.png)
 
+### Profit & Cost
+![Profit and Cost page](images/profit_cost.png)
+
+### Customers & Returns
+![Customers and Returns page](images/customers_returns.png)
 1. **Sales** — Total Sales, Total Orders, Avg Order Value, Active Customers; monthly trend; Top 9 governorates; sales by category; sales by payment method.
 2. **Profit & Cost** — Sales (Known Product), Total Cost, Total Profit, Margin; profit vs cost by month; Top 9 governorates by profit; margin by category; Top 10 products by profit.
 3. **Customers & Returns** — Active Customers, Return Rate, Cancel Rate, Returned Orders; return rate by month and by acquisition channel; returns by reason; Top 10 customers by sales.
